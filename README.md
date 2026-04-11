@@ -35,10 +35,14 @@ Promover a inclusão e acessibilidade linguística durante os cultos e programas
 ## 📦 Requisitos
 
 ### Backend (Python)
-### Frontend
+### Frontend (TypeScript)
 ### Instalação
+
+```sh
 git clone https://github.com/{seu-usuario}/translation-platform.git
 cd translation-platform
+```
+
 
 ## Contribuir
 Contribuições são bem-vindas! Por favor:

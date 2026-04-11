@@ -1,0 +1,31 @@
+main {
+  display: flex;
+  flex-direction: column;
+}
+
+.welcome_message {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0;
+}
+
+.hero {
+  position: relative;
+
+  .logo {
+    width: 240px;
+    border-radius: 50%;
+    position: relative;
+    z-index: 0;
+  }
+}
+
+.cover {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 32px;
+  padding: 32px 16px;
+}
