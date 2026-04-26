@@ -1,0 +1,20 @@
+# basic python ignores
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+*.dylib
+*.egg
+*.egg-info
+dist
+build
+eggs
+parts
+sdist
+var
+wheels
+.venv
+
+// Vosk model files
+vosk*
