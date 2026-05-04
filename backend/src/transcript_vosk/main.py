@@ -1,6 +1,6 @@
 import sounddevice as sd
 
-from recognizer import Recognizer
+from .recognizer import Recognizer
 
 SAMPLE_RATE = 16000
 BLOCK_SIZE = 8192
