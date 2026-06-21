@@ -35,10 +35,35 @@ Promover a inclusão e acessibilidade linguística durante os cultos e programas
 ## 📦 Requisitos
 
 ### Backend (Python)
+
+- Python 3
+
 ### Frontend
+
+- Node.js@20
+
 ### Instalação
+
+```
 git clone https://github.com/{seu-usuario}/translation-platform.git
 cd translation-platform
+```
+
+#### Frontend
+
+```sh
+cd frontend
+npm i
+```
+
+#### Backend
+
+```sh
+cd backend
+python -m venv .venv
+source ./.venv/bin/activate
+pip install requirements.txt
+```
 
 ## Contribuir
 Contribuições são bem-vindas! Por favor:
